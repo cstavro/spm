@@ -1,0 +1,11 @@
+spm
+
+# macOS
+.DS_Store
+
+# Editor directories
+.idea/
+.vscode/
+
+# Test binaries
+*.test

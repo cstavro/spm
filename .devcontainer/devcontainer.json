@@ -1,0 +1,30 @@
+{
+	"name": "spm",
+	
+	"build": {
+		"dockerfile": "Dockerfile",
+		"context": "."
+	},
+
+	// Features to add to the dev container. More info: https://containers.dev/features.
+	"features": {},
+
+	"mounts": [
+		{
+			"source": "opencode-workspace",
+			"target": "/mnt/opencode-workspace",
+			"type": "volume"
+		}
+	],
+
+	"containerEnv": {
+		"LOCAL_WORKSPACE_FOLDER": "${localWorkspaceFolder}",
+		"CONTAINER_WORKSPACE_FOLDER": "${containerWorkspaceFolder}"
+	},
+
+	"remoteEnv": {
+    	"PATH": "${containerEnv:PATH}:/usr/local/go/bin"
+  	},
+	
+	"postCreateCommand": "${containerWorkspaceFolder}/.devcontainer/lifecycle-scripts/post-create.sh"
+}

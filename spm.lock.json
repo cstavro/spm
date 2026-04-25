@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "caveman": {
+      "source": "github:JuliusBrussee/caveman/caveman",
+      "resolved_version": "v1.6.0",
+      "commit": "c2ed24b3e5d412cd0c25197b2bc9af587621fd99",
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  }
+}
